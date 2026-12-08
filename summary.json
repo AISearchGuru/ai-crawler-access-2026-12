@@ -1,0 +1,1223 @@
+{
+  "law": {
+    "sites": 100,
+    "collected": [
+      "2026-12-07T20:59:43.646Z",
+      "2026-12-07T21:02:28.507Z"
+    ],
+    "robots_state": {
+      "read": 92,
+      "no-rules": 1,
+      "absent": 1,
+      "refused": 6,
+      "server-error": 0,
+      "unreachable": 0,
+      "not-determined": 0
+    },
+    "rules_established": 94,
+    "robots_files_read": 92,
+    "no_file_served": 2,
+    "rules_not_established": 6,
+    "refused_robots_txt_to_this_crawler": {
+      "n": 6,
+      "of": 100,
+      "pct": 6,
+      "low": 2.8,
+      "high": 12.5
+    },
+    "names_an_ai_crawler": {
+      "n": 9,
+      "of": 94,
+      "pct": 9.6,
+      "low": 5.1,
+      "high": 17.2
+    },
+    "closed_to_unlisted_crawlers": {
+      "n": 0,
+      "of": 94,
+      "pct": 0,
+      "low": 0,
+      "high": 3.9
+    },
+    "closed": {
+      "OAI-SearchBot": {
+        "n": 0,
+        "of": 94,
+        "pct": 0,
+        "low": 0,
+        "high": 3.9
+      },
+      "Claude-SearchBot": {
+        "n": 0,
+        "of": 94,
+        "pct": 0,
+        "low": 0,
+        "high": 3.9
+      },
+      "PerplexityBot": {
+        "n": 1,
+        "of": 94,
+        "pct": 1.1,
+        "low": 0.2,
+        "high": 5.8
+      },
+      "Googlebot": {
+        "n": 0,
+        "of": 94,
+        "pct": 0,
+        "low": 0,
+        "high": 3.9
+      },
+      "Bingbot": {
+        "n": 0,
+        "of": 94,
+        "pct": 0,
+        "low": 0,
+        "high": 3.9
+      },
+      "GPTBot": {
+        "n": 7,
+        "of": 94,
+        "pct": 7.4,
+        "low": 3.7,
+        "high": 14.6
+      },
+      "ClaudeBot": {
+        "n": 6,
+        "of": 94,
+        "pct": 6.4,
+        "low": 3,
+        "high": 13.2
+      },
+      "Google-Extended": {
+        "n": 5,
+        "of": 94,
+        "pct": 5.3,
+        "low": 2.3,
+        "high": 11.9
+      },
+      "Applebot-Extended": {
+        "n": 5,
+        "of": 94,
+        "pct": 5.3,
+        "low": 2.3,
+        "high": 11.9
+      },
+      "CCBot": {
+        "n": 6,
+        "of": 94,
+        "pct": 6.4,
+        "low": 3,
+        "high": 13.2
+      },
+      "meta-externalagent": {
+        "n": 5,
+        "of": 94,
+        "pct": 5.3,
+        "low": 2.3,
+        "high": 11.9
+      },
+      "Amazonbot": {
+        "n": 5,
+        "of": 94,
+        "pct": 5.3,
+        "low": 2.3,
+        "high": 11.9
+      },
+      "Claude-User": {
+        "n": 0,
+        "of": 94,
+        "pct": 0,
+        "low": 0,
+        "high": 3.9
+      }
+    },
+    "closed_to_any_ai_search_crawler": {
+      "n": 1,
+      "of": 94,
+      "pct": 1.1,
+      "low": 0.2,
+      "high": 5.8
+    },
+    "closed_to_every_ai_search_crawler": {
+      "n": 0,
+      "of": 94,
+      "pct": 0,
+      "low": 0,
+      "high": 3.9
+    },
+    "closed_to_any_ai_search_crawler_at_most": {
+      "n": 7,
+      "of": 100,
+      "pct": 7,
+      "low": 3.4,
+      "high": 13.7
+    },
+    "closed_to_any_training_crawler": {
+      "n": 8,
+      "of": 94,
+      "pct": 8.5,
+      "low": 4.4,
+      "high": 15.9
+    },
+    "closed_to_every_training_crawler": {
+      "n": 5,
+      "of": 94,
+      "pct": 5.3,
+      "low": 2.3,
+      "high": 11.9
+    },
+    "training_closed_by_a_cloudflare_block": {
+      "n": 5,
+      "of": 8,
+      "pct": 62.5,
+      "low": 30.6,
+      "high": 86.3
+    },
+    "closed_training_and_an_ai_search_crawler": {
+      "n": 1,
+      "of": 8,
+      "pct": 12.5,
+      "low": 2.2,
+      "high": 47.1
+    },
+    "closed_gptbot": {
+      "n": 7,
+      "of": 94,
+      "pct": 7.4,
+      "low": 3.7,
+      "high": 14.6
+    },
+    "gptbot_closed_search_not_closed": {
+      "n": 7,
+      "of": 7,
+      "pct": 100,
+      "low": 64.6,
+      "high": 100
+    },
+    "gptbot_closed_search_closed_too": {
+      "n": 0,
+      "of": 7,
+      "pct": 0,
+      "low": 0,
+      "high": 35.4
+    },
+    "gptbot_closed_and_search_named_and_admitted": {
+      "n": 1,
+      "of": 7,
+      "pct": 14.3,
+      "low": 2.6,
+      "high": 51.3
+    },
+    "gptbot_closed_and_search_never_mentioned": {
+      "n": 6,
+      "of": 7,
+      "pct": 85.7,
+      "low": 48.7,
+      "high": 97.4
+    },
+    "gptbot_closed_by_a_cloudflare_block": {
+      "n": 5,
+      "of": 7,
+      "pct": 71.4,
+      "low": 35.9,
+      "high": 91.8
+    },
+    "cloudflare_managed_block": {
+      "n": 5,
+      "of": 92,
+      "pct": 5.4,
+      "low": 2.3,
+      "high": 12.1
+    },
+    "content_signal": {
+      "n": 7,
+      "of": 92,
+      "pct": 7.6,
+      "low": 3.7,
+      "high": 14.9
+    },
+    "content_signal_no_training": {
+      "n": 6,
+      "of": 92,
+      "pct": 6.5,
+      "low": 3,
+      "high": 13.5
+    },
+    "judged_on_two_paths_only": {
+      "n": 12,
+      "of": 94,
+      "pct": 12.8,
+      "low": 7.5,
+      "high": 21
+    },
+    "llms_txt": {
+      "n": 10,
+      "of": 92,
+      "pct": 10.9,
+      "low": 6,
+      "high": 18.9
+    },
+    "llms_txt_with_a_generator_signature": {
+      "n": 0,
+      "of": 10,
+      "pct": 0,
+      "low": 0,
+      "high": 27.8
+    },
+    "llms_address_serving_something_else": {
+      "n": 5,
+      "of": 92,
+      "pct": 5.4,
+      "low": 2.3,
+      "high": 12.1
+    },
+    "llms_requests_that_failed": 2,
+    "answered_through_cloudflare": {
+      "n": 62,
+      "of": 100,
+      "pct": 62,
+      "low": 52.2,
+      "high": 70.9
+    },
+    "home_pages_read": 83,
+    "home_page_refused_to_this_crawler": {
+      "n": 11,
+      "of": 94,
+      "pct": 11.7,
+      "low": 6.7,
+      "high": 19.8
+    },
+    "refused_or_did_not_answer": {
+      "n": 17,
+      "of": 100,
+      "pct": 17,
+      "low": 10.9,
+      "high": 25.5
+    },
+    "parent_sites": 0
+  },
+  "medicine": {
+    "sites": 98,
+    "collected": [
+      "2026-12-07T21:05:57.525Z",
+      "2026-12-07T21:08:14.611Z"
+    ],
+    "robots_state": {
+      "read": 87,
+      "no-rules": 0,
+      "absent": 0,
+      "refused": 10,
+      "server-error": 0,
+      "unreachable": 1,
+      "not-determined": 0
+    },
+    "rules_established": 87,
+    "robots_files_read": 87,
+    "no_file_served": 0,
+    "rules_not_established": 11,
+    "refused_robots_txt_to_this_crawler": {
+      "n": 10,
+      "of": 98,
+      "pct": 10.2,
+      "low": 5.6,
+      "high": 17.8
+    },
+    "names_an_ai_crawler": {
+      "n": 13,
+      "of": 87,
+      "pct": 14.9,
+      "low": 8.9,
+      "high": 23.9
+    },
+    "closed_to_unlisted_crawlers": {
+      "n": 1,
+      "of": 87,
+      "pct": 1.1,
+      "low": 0.2,
+      "high": 6.2
+    },
+    "closed": {
+      "OAI-SearchBot": {
+        "n": 1,
+        "of": 87,
+        "pct": 1.1,
+        "low": 0.2,
+        "high": 6.2
+      },
+      "Claude-SearchBot": {
+        "n": 1,
+        "of": 87,
+        "pct": 1.1,
+        "low": 0.2,
+        "high": 6.2
+      },
+      "PerplexityBot": {
+        "n": 2,
+        "of": 87,
+        "pct": 2.3,
+        "low": 0.6,
+        "high": 8
+      },
+      "Googlebot": {
+        "n": 0,
+        "of": 87,
+        "pct": 0,
+        "low": 0,
+        "high": 4.2
+      },
+      "Bingbot": {
+        "n": 0,
+        "of": 87,
+        "pct": 0,
+        "low": 0,
+        "high": 4.2
+      },
+      "GPTBot": {
+        "n": 9,
+        "of": 87,
+        "pct": 10.3,
+        "low": 5.5,
+        "high": 18.5
+      },
+      "ClaudeBot": {
+        "n": 7,
+        "of": 87,
+        "pct": 8,
+        "low": 4,
+        "high": 15.7
+      },
+      "Google-Extended": {
+        "n": 6,
+        "of": 87,
+        "pct": 6.9,
+        "low": 3.2,
+        "high": 14.2
+      },
+      "Applebot-Extended": {
+        "n": 4,
+        "of": 87,
+        "pct": 4.6,
+        "low": 1.8,
+        "high": 11.2
+      },
+      "CCBot": {
+        "n": 4,
+        "of": 87,
+        "pct": 4.6,
+        "low": 1.8,
+        "high": 11.2
+      },
+      "meta-externalagent": {
+        "n": 6,
+        "of": 87,
+        "pct": 6.9,
+        "low": 3.2,
+        "high": 14.2
+      },
+      "Amazonbot": {
+        "n": 6,
+        "of": 87,
+        "pct": 6.9,
+        "low": 3.2,
+        "high": 14.2
+      },
+      "Claude-User": {
+        "n": 1,
+        "of": 87,
+        "pct": 1.1,
+        "low": 0.2,
+        "high": 6.2
+      }
+    },
+    "closed_to_any_ai_search_crawler": {
+      "n": 4,
+      "of": 87,
+      "pct": 4.6,
+      "low": 1.8,
+      "high": 11.2
+    },
+    "closed_to_every_ai_search_crawler": {
+      "n": 0,
+      "of": 87,
+      "pct": 0,
+      "low": 0,
+      "high": 4.2
+    },
+    "closed_to_any_ai_search_crawler_at_most": {
+      "n": 15,
+      "of": 98,
+      "pct": 15.3,
+      "low": 9.5,
+      "high": 23.7
+    },
+    "closed_to_any_training_crawler": {
+      "n": 10,
+      "of": 87,
+      "pct": 11.5,
+      "low": 6.4,
+      "high": 19.9
+    },
+    "closed_to_every_training_crawler": {
+      "n": 3,
+      "of": 87,
+      "pct": 3.4,
+      "low": 1.2,
+      "high": 9.7
+    },
+    "training_closed_by_a_cloudflare_block": {
+      "n": 2,
+      "of": 10,
+      "pct": 20,
+      "low": 5.7,
+      "high": 51
+    },
+    "closed_training_and_an_ai_search_crawler": {
+      "n": 4,
+      "of": 10,
+      "pct": 40,
+      "low": 16.8,
+      "high": 68.7
+    },
+    "closed_gptbot": {
+      "n": 9,
+      "of": 87,
+      "pct": 10.3,
+      "low": 5.5,
+      "high": 18.5
+    },
+    "gptbot_closed_search_not_closed": {
+      "n": 8,
+      "of": 9,
+      "pct": 88.9,
+      "low": 56.5,
+      "high": 98
+    },
+    "gptbot_closed_search_closed_too": {
+      "n": 1,
+      "of": 9,
+      "pct": 11.1,
+      "low": 2,
+      "high": 43.5
+    },
+    "gptbot_closed_and_search_named_and_admitted": {
+      "n": 3,
+      "of": 9,
+      "pct": 33.3,
+      "low": 12.1,
+      "high": 64.6
+    },
+    "gptbot_closed_and_search_never_mentioned": {
+      "n": 5,
+      "of": 9,
+      "pct": 55.6,
+      "low": 26.7,
+      "high": 81.1
+    },
+    "gptbot_closed_by_a_cloudflare_block": {
+      "n": 2,
+      "of": 9,
+      "pct": 22.2,
+      "low": 6.3,
+      "high": 54.7
+    },
+    "cloudflare_managed_block": {
+      "n": 2,
+      "of": 87,
+      "pct": 2.3,
+      "low": 0.6,
+      "high": 8
+    },
+    "content_signal": {
+      "n": 2,
+      "of": 87,
+      "pct": 2.3,
+      "low": 0.6,
+      "high": 8
+    },
+    "content_signal_no_training": {
+      "n": 2,
+      "of": 87,
+      "pct": 2.3,
+      "low": 0.6,
+      "high": 8
+    },
+    "judged_on_two_paths_only": {
+      "n": 14,
+      "of": 87,
+      "pct": 16.1,
+      "low": 9.8,
+      "high": 25.2
+    },
+    "llms_txt": {
+      "n": 14,
+      "of": 84,
+      "pct": 16.7,
+      "low": 10.2,
+      "high": 26.1
+    },
+    "llms_txt_with_a_generator_signature": {
+      "n": 1,
+      "of": 14,
+      "pct": 7.1,
+      "low": 1.3,
+      "high": 31.5
+    },
+    "llms_address_serving_something_else": {
+      "n": 6,
+      "of": 84,
+      "pct": 7.1,
+      "low": 3.3,
+      "high": 14.7
+    },
+    "llms_requests_that_failed": 3,
+    "answered_through_cloudflare": {
+      "n": 28,
+      "of": 98,
+      "pct": 28.6,
+      "low": 20.6,
+      "high": 38.2
+    },
+    "home_pages_read": 79,
+    "home_page_refused_to_this_crawler": {
+      "n": 6,
+      "of": 86,
+      "pct": 7,
+      "low": 3.2,
+      "high": 14.4
+    },
+    "refused_or_did_not_answer": {
+      "n": 17,
+      "of": 98,
+      "pct": 17.3,
+      "low": 11.1,
+      "high": 26
+    },
+    "parent_sites": 2
+  },
+  "wealth": {
+    "sites": 97,
+    "collected": [
+      "2026-12-07T21:02:16.051Z",
+      "2026-12-07T21:06:16.615Z"
+    ],
+    "robots_state": {
+      "read": 77,
+      "no-rules": 2,
+      "absent": 6,
+      "refused": 6,
+      "server-error": 0,
+      "unreachable": 6,
+      "not-determined": 0
+    },
+    "rules_established": 85,
+    "robots_files_read": 77,
+    "no_file_served": 8,
+    "rules_not_established": 12,
+    "refused_robots_txt_to_this_crawler": {
+      "n": 6,
+      "of": 97,
+      "pct": 6.2,
+      "low": 2.9,
+      "high": 12.8
+    },
+    "names_an_ai_crawler": {
+      "n": 8,
+      "of": 85,
+      "pct": 9.4,
+      "low": 4.8,
+      "high": 17.5
+    },
+    "closed_to_unlisted_crawlers": {
+      "n": 0,
+      "of": 85,
+      "pct": 0,
+      "low": 0,
+      "high": 4.3
+    },
+    "closed": {
+      "OAI-SearchBot": {
+        "n": 0,
+        "of": 85,
+        "pct": 0,
+        "low": 0,
+        "high": 4.3
+      },
+      "Claude-SearchBot": {
+        "n": 0,
+        "of": 85,
+        "pct": 0,
+        "low": 0,
+        "high": 4.3
+      },
+      "PerplexityBot": {
+        "n": 0,
+        "of": 85,
+        "pct": 0,
+        "low": 0,
+        "high": 4.3
+      },
+      "Googlebot": {
+        "n": 0,
+        "of": 85,
+        "pct": 0,
+        "low": 0,
+        "high": 4.3
+      },
+      "Bingbot": {
+        "n": 0,
+        "of": 85,
+        "pct": 0,
+        "low": 0,
+        "high": 4.3
+      },
+      "GPTBot": {
+        "n": 3,
+        "of": 85,
+        "pct": 3.5,
+        "low": 1.2,
+        "high": 9.9
+      },
+      "ClaudeBot": {
+        "n": 2,
+        "of": 85,
+        "pct": 2.4,
+        "low": 0.6,
+        "high": 8.2
+      },
+      "Google-Extended": {
+        "n": 3,
+        "of": 85,
+        "pct": 3.5,
+        "low": 1.2,
+        "high": 9.9
+      },
+      "Applebot-Extended": {
+        "n": 2,
+        "of": 85,
+        "pct": 2.4,
+        "low": 0.6,
+        "high": 8.2
+      },
+      "CCBot": {
+        "n": 4,
+        "of": 85,
+        "pct": 4.7,
+        "low": 1.8,
+        "high": 11.5
+      },
+      "meta-externalagent": {
+        "n": 3,
+        "of": 85,
+        "pct": 3.5,
+        "low": 1.2,
+        "high": 9.9
+      },
+      "Amazonbot": {
+        "n": 3,
+        "of": 85,
+        "pct": 3.5,
+        "low": 1.2,
+        "high": 9.9
+      },
+      "Claude-User": {
+        "n": 0,
+        "of": 85,
+        "pct": 0,
+        "low": 0,
+        "high": 4.3
+      }
+    },
+    "closed_to_any_ai_search_crawler": {
+      "n": 0,
+      "of": 85,
+      "pct": 0,
+      "low": 0,
+      "high": 4.3
+    },
+    "closed_to_every_ai_search_crawler": {
+      "n": 0,
+      "of": 85,
+      "pct": 0,
+      "low": 0,
+      "high": 4.3
+    },
+    "closed_to_any_ai_search_crawler_at_most": {
+      "n": 12,
+      "of": 97,
+      "pct": 12.4,
+      "low": 7.2,
+      "high": 20.4
+    },
+    "closed_to_any_training_crawler": {
+      "n": 5,
+      "of": 85,
+      "pct": 5.9,
+      "low": 2.5,
+      "high": 13
+    },
+    "closed_to_every_training_crawler": {
+      "n": 2,
+      "of": 85,
+      "pct": 2.4,
+      "low": 0.6,
+      "high": 8.2
+    },
+    "training_closed_by_a_cloudflare_block": {
+      "n": 2,
+      "of": 5,
+      "pct": 40,
+      "low": 11.8,
+      "high": 76.9
+    },
+    "closed_training_and_an_ai_search_crawler": {
+      "n": 0,
+      "of": 5,
+      "pct": 0,
+      "low": 0,
+      "high": 43.4
+    },
+    "closed_gptbot": {
+      "n": 3,
+      "of": 85,
+      "pct": 3.5,
+      "low": 1.2,
+      "high": 9.9
+    },
+    "gptbot_closed_search_not_closed": {
+      "n": 3,
+      "of": 3,
+      "pct": 100,
+      "low": 43.8,
+      "high": 100
+    },
+    "gptbot_closed_search_closed_too": {
+      "n": 0,
+      "of": 3,
+      "pct": 0,
+      "low": 0,
+      "high": 56.2
+    },
+    "gptbot_closed_and_search_named_and_admitted": {
+      "n": 0,
+      "of": 3,
+      "pct": 0,
+      "low": 0,
+      "high": 56.2
+    },
+    "gptbot_closed_and_search_never_mentioned": {
+      "n": 3,
+      "of": 3,
+      "pct": 100,
+      "low": 43.8,
+      "high": 100
+    },
+    "gptbot_closed_by_a_cloudflare_block": {
+      "n": 2,
+      "of": 3,
+      "pct": 66.7,
+      "low": 20.8,
+      "high": 93.9
+    },
+    "cloudflare_managed_block": {
+      "n": 2,
+      "of": 77,
+      "pct": 2.6,
+      "low": 0.7,
+      "high": 9
+    },
+    "content_signal": {
+      "n": 2,
+      "of": 77,
+      "pct": 2.6,
+      "low": 0.7,
+      "high": 9
+    },
+    "content_signal_no_training": {
+      "n": 2,
+      "of": 77,
+      "pct": 2.6,
+      "low": 0.7,
+      "high": 9
+    },
+    "judged_on_two_paths_only": {
+      "n": 8,
+      "of": 85,
+      "pct": 9.4,
+      "low": 4.8,
+      "high": 17.5
+    },
+    "llms_txt": {
+      "n": 29,
+      "of": 84,
+      "pct": 34.5,
+      "low": 25.2,
+      "high": 45.2
+    },
+    "llms_txt_with_a_generator_signature": {
+      "n": 3,
+      "of": 29,
+      "pct": 10.3,
+      "low": 3.6,
+      "high": 26.4
+    },
+    "llms_address_serving_something_else": {
+      "n": 4,
+      "of": 84,
+      "pct": 4.8,
+      "low": 1.9,
+      "high": 11.6
+    },
+    "llms_requests_that_failed": 1,
+    "answered_through_cloudflare": {
+      "n": 48,
+      "of": 97,
+      "pct": 49.5,
+      "low": 39.7,
+      "high": 59.3
+    },
+    "home_pages_read": 82,
+    "home_page_refused_to_this_crawler": {
+      "n": 2,
+      "of": 85,
+      "pct": 2.4,
+      "low": 0.6,
+      "high": 8.2
+    },
+    "refused_or_did_not_answer": {
+      "n": 14,
+      "of": 97,
+      "pct": 14.4,
+      "low": 8.8,
+      "high": 22.8
+    },
+    "parent_sites": 18
+  },
+  "all": {
+    "sites": 295,
+    "collected": [
+      "2026-12-07T20:59:43.646Z",
+      "2026-12-07T21:08:14.611Z"
+    ],
+    "robots_state": {
+      "read": 256,
+      "no-rules": 3,
+      "absent": 7,
+      "refused": 22,
+      "server-error": 0,
+      "unreachable": 7,
+      "not-determined": 0
+    },
+    "rules_established": 266,
+    "robots_files_read": 256,
+    "no_file_served": 10,
+    "rules_not_established": 29,
+    "refused_robots_txt_to_this_crawler": {
+      "n": 22,
+      "of": 295,
+      "pct": 7.5,
+      "low": 5,
+      "high": 11
+    },
+    "names_an_ai_crawler": {
+      "n": 30,
+      "of": 266,
+      "pct": 11.3,
+      "low": 8,
+      "high": 15.6
+    },
+    "closed_to_unlisted_crawlers": {
+      "n": 1,
+      "of": 266,
+      "pct": 0.4,
+      "low": 0.1,
+      "high": 2.1
+    },
+    "closed": {
+      "OAI-SearchBot": {
+        "n": 1,
+        "of": 266,
+        "pct": 0.4,
+        "low": 0.1,
+        "high": 2.1
+      },
+      "Claude-SearchBot": {
+        "n": 1,
+        "of": 266,
+        "pct": 0.4,
+        "low": 0.1,
+        "high": 2.1
+      },
+      "PerplexityBot": {
+        "n": 3,
+        "of": 266,
+        "pct": 1.1,
+        "low": 0.4,
+        "high": 3.3
+      },
+      "Googlebot": {
+        "n": 0,
+        "of": 266,
+        "pct": 0,
+        "low": 0,
+        "high": 1.4
+      },
+      "Bingbot": {
+        "n": 0,
+        "of": 266,
+        "pct": 0,
+        "low": 0,
+        "high": 1.4
+      },
+      "GPTBot": {
+        "n": 19,
+        "of": 266,
+        "pct": 7.1,
+        "low": 4.6,
+        "high": 10.9
+      },
+      "ClaudeBot": {
+        "n": 15,
+        "of": 266,
+        "pct": 5.6,
+        "low": 3.4,
+        "high": 9.1
+      },
+      "Google-Extended": {
+        "n": 14,
+        "of": 266,
+        "pct": 5.3,
+        "low": 3.2,
+        "high": 8.6
+      },
+      "Applebot-Extended": {
+        "n": 11,
+        "of": 266,
+        "pct": 4.1,
+        "low": 2.3,
+        "high": 7.3
+      },
+      "CCBot": {
+        "n": 14,
+        "of": 266,
+        "pct": 5.3,
+        "low": 3.2,
+        "high": 8.6
+      },
+      "meta-externalagent": {
+        "n": 14,
+        "of": 266,
+        "pct": 5.3,
+        "low": 3.2,
+        "high": 8.6
+      },
+      "Amazonbot": {
+        "n": 14,
+        "of": 266,
+        "pct": 5.3,
+        "low": 3.2,
+        "high": 8.6
+      },
+      "Claude-User": {
+        "n": 1,
+        "of": 266,
+        "pct": 0.4,
+        "low": 0.1,
+        "high": 2.1
+      }
+    },
+    "closed_to_any_ai_search_crawler": {
+      "n": 5,
+      "of": 266,
+      "pct": 1.9,
+      "low": 0.8,
+      "high": 4.3
+    },
+    "closed_to_every_ai_search_crawler": {
+      "n": 0,
+      "of": 266,
+      "pct": 0,
+      "low": 0,
+      "high": 1.4
+    },
+    "closed_to_any_ai_search_crawler_at_most": {
+      "n": 34,
+      "of": 295,
+      "pct": 11.5,
+      "low": 8.4,
+      "high": 15.7
+    },
+    "closed_to_any_training_crawler": {
+      "n": 23,
+      "of": 266,
+      "pct": 8.6,
+      "low": 5.8,
+      "high": 12.6
+    },
+    "closed_to_every_training_crawler": {
+      "n": 10,
+      "of": 266,
+      "pct": 3.8,
+      "low": 2.1,
+      "high": 6.8
+    },
+    "training_closed_by_a_cloudflare_block": {
+      "n": 9,
+      "of": 23,
+      "pct": 39.1,
+      "low": 22.2,
+      "high": 59.2
+    },
+    "closed_training_and_an_ai_search_crawler": {
+      "n": 5,
+      "of": 23,
+      "pct": 21.7,
+      "low": 9.7,
+      "high": 41.9
+    },
+    "closed_gptbot": {
+      "n": 19,
+      "of": 266,
+      "pct": 7.1,
+      "low": 4.6,
+      "high": 10.9
+    },
+    "gptbot_closed_search_not_closed": {
+      "n": 18,
+      "of": 19,
+      "pct": 94.7,
+      "low": 75.4,
+      "high": 99.1
+    },
+    "gptbot_closed_search_closed_too": {
+      "n": 1,
+      "of": 19,
+      "pct": 5.3,
+      "low": 0.9,
+      "high": 24.6
+    },
+    "gptbot_closed_and_search_named_and_admitted": {
+      "n": 4,
+      "of": 19,
+      "pct": 21.1,
+      "low": 8.5,
+      "high": 43.3
+    },
+    "gptbot_closed_and_search_never_mentioned": {
+      "n": 14,
+      "of": 19,
+      "pct": 73.7,
+      "low": 51.2,
+      "high": 88.2
+    },
+    "gptbot_closed_by_a_cloudflare_block": {
+      "n": 9,
+      "of": 19,
+      "pct": 47.4,
+      "low": 27.3,
+      "high": 68.3
+    },
+    "cloudflare_managed_block": {
+      "n": 9,
+      "of": 256,
+      "pct": 3.5,
+      "low": 1.9,
+      "high": 6.5
+    },
+    "content_signal": {
+      "n": 11,
+      "of": 256,
+      "pct": 4.3,
+      "low": 2.4,
+      "high": 7.5
+    },
+    "content_signal_no_training": {
+      "n": 10,
+      "of": 256,
+      "pct": 3.9,
+      "low": 2.1,
+      "high": 7
+    },
+    "judged_on_two_paths_only": {
+      "n": 34,
+      "of": 266,
+      "pct": 12.8,
+      "low": 9.3,
+      "high": 17.3
+    },
+    "llms_txt": {
+      "n": 53,
+      "of": 260,
+      "pct": 20.4,
+      "low": 15.9,
+      "high": 25.7
+    },
+    "llms_txt_with_a_generator_signature": {
+      "n": 4,
+      "of": 53,
+      "pct": 7.5,
+      "low": 3,
+      "high": 17.9
+    },
+    "llms_address_serving_something_else": {
+      "n": 15,
+      "of": 260,
+      "pct": 5.8,
+      "low": 3.5,
+      "high": 9.3
+    },
+    "llms_requests_that_failed": 6,
+    "answered_through_cloudflare": {
+      "n": 138,
+      "of": 295,
+      "pct": 46.8,
+      "low": 41.2,
+      "high": 52.5
+    },
+    "home_pages_read": 244,
+    "home_page_refused_to_this_crawler": {
+      "n": 19,
+      "of": 265,
+      "pct": 7.2,
+      "low": 4.6,
+      "high": 10.9
+    },
+    "refused_or_did_not_answer": {
+      "n": 48,
+      "of": 295,
+      "pct": 16.3,
+      "low": 12.5,
+      "high": 20.9
+    },
+    "parent_sites": 20
+  },
+  "method": {
+    "crawler": "Mozilla/5.0 (compatible; AISearchGuruResearch/1.0; +https://aisearchguru.com/research)",
+    "names_reported": {
+      "aiSearch": [
+        "OAI-SearchBot",
+        "Claude-SearchBot",
+        "PerplexityBot"
+      ],
+      "search": [
+        "Googlebot",
+        "Bingbot"
+      ],
+      "training": [
+        "GPTBot",
+        "ClaudeBot",
+        "Google-Extended",
+        "Applebot-Extended",
+        "CCBot",
+        "meta-externalagent",
+        "Amazonbot"
+      ],
+      "userFetch": [
+        "Claude-User"
+      ]
+    },
+    "paths_sampled": "the home page, up to twelve paths the home page links to, and one path the site does not list",
+    "closed_means": "no sampled path may be read, or only the home page",
+    "interval": "Wilson score, 95%"
+  }
+}
